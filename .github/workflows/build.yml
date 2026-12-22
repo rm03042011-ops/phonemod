@@ -5,6 +5,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
+      - run: unzip -o phonemod-update.zip || true
       - uses: actions/setup-java@v5
         with:
           java-version: '25'
