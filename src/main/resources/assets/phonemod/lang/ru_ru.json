@@ -1,0 +1,9 @@
+{
+ "item.phonemod.phone": "Телефон",
+ "item.phonemod.house_small": "Маленький дом",
+ "item.phonemod.house_big": "Большой дом",
+ "item.phonemod.mansion": "Модерн-особняк",
+ "item.phonemod.sports_car": "Спорткар",
+ "item.phonemod.monster_statue": "Статуя монстрика",
+ "itemGroup.phonemod": "Мод с телефоном"
+}
