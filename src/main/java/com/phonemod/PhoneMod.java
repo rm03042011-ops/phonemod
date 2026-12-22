@@ -78,7 +78,7 @@ public class PhoneMod implements ModInitializer {
 	}
 
 	public static void give(ServerPlayer player, ItemStack stack) {
-		player.getInventory().placeItemBackInInventory(stack);
+		player.getInventory().placeItemBackInInventory(stack, net.minecraft.util.Prediction.SERVER_ONLY);
 	}
 
 	public static int coins(ServerPlayer player) {
